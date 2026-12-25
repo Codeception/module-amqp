@@ -16,7 +16,7 @@
 	"minimum-stability": "RC",
 	"require": {
 		"php": "^8.2",
-		"codeception/codeception": "^5.0.0-RC1",
+		"codeception/codeception": "^5.0.0-RC1 | ^6.0",
 		"php-amqplib/php-amqplib": "^2.10 | ^3.0"
 	},
 	"autoload": {
